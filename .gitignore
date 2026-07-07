@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.egg-info/
+
+# Model cache
+hf_cache/
+
+# Generated audio
+output/*.wav
+voice_sample.wav
+
+# Temp
+tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+install_log_full.txt
